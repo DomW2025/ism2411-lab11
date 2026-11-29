@@ -1,3 +1,16 @@
+# Question 1
+# I would use .get() when a dictionary key might not exist and I want to
+# avoid an error by providing a default value. I would use bracket notation
+# when I know the key exists and need its value. My rule of thumb is to use
+# .get() for optional information and brackets for required information.
+
+# Question 2
+# Exercise 8 reminds me of Excel's SUMIF or SUMIFS functions because both
+# calculate totals based on categories such as region. Python is more useful
+# for large datasets because it can automate calculations, process large
+# amounts of data, and handle more complex operations without manually
+# editing formulas or cells.
+
 # ==========================================
 # EXERCISE 1 - One Customer
 # ==========================================
